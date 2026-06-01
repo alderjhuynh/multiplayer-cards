@@ -1,0 +1,10 @@
+{
+  "name": "card-sandbox",
+  "version": "1.0.0",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3",
+    "uuid": "^11.1.0"
+  }
+}
